@@ -14,5 +14,9 @@ Doors throughout the maze will randomly open or close. This would be problematic
 ### Fake items
 During item generation fake items are generated that can only be seen as fake when leaving the maze, or the item ends up being a lure for specific monsters. Like an obsession 
 
+## Traps
+### Dropdown
+A trap that is like our dropdown trap but instead of dropping into spikes and dying it instead drops you down one floor.
+
 ### Increased enemy aggressiveness
 Enemies are more aggressive.
