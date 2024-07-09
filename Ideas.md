@@ -1,6 +1,14 @@
 Welcome to the Unity3DMaze wiki!
 
 # Maze 
+## Generation
+During initial load. The place would be loaded into a familiar almost non-RNG maze. The maze would lead to several pathways. The player would not know, but each pathway leads to a different generated maze. These mazes could have certain variable tweaks.
+- High/low loot
+- High/low traps
+- Extreme/passive enemies.
+
+This would allow for coop players to "split up" and then be doomed.
+
 ## Modifiers
 ### All doors locked
 All doors throughout the maze are locked.
