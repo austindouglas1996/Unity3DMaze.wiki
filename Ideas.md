@@ -28,3 +28,12 @@ A trap that is like our dropdown trap but instead of dropping into spikes and dy
 
 ### Increased enemy aggressiveness
 Enemies are more aggressive.
+
+# Enemies
+### Stalker
+Runs away from the player, scared. Prefers to sit in doorways. Places bear traps on random tiles as he runs.
+
+
+# Traps
+### Bear trap
+A bear trap stops a player from running if engaged. If the player runs into an engaged trap the player 'screams' causing their position to be known by nearby enemies. Players can disengage a trap
